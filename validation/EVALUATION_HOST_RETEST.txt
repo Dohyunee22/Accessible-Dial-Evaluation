@@ -1,0 +1,32 @@
+test_active_low_pwm_and_ack (__main__.DialPair.test_active_low_pwm_and_ack) ... ok
+test_actual_dual_board_software (__main__.DialPair.test_actual_dual_board_software) ... ok
+test_local_music_event_order_and_gating (__main__.DialPair.test_local_music_event_order_and_gating) ... PASS validated music frame, exact capability, gated pitch, 1% PWM, retained first normal note and fresh owner
+ok
+test_mismatched_pwm_readback_never_acknowledges (__main__.DialPair.test_mismatched_pwm_readback_never_acknowledges) ... ok
+test_music_mutes_on_unpolled_board_lease_expiry (__main__.DialPair.test_music_mutes_on_unpolled_board_lease_expiry) ... ok
+test_music_pitch_failure_and_independent_lease (__main__.DialPair.test_music_pitch_failure_and_independent_lease) ... ok
+test_real_optional_adc_and_missing_matrix (__main__.DialPair.test_real_optional_adc_and_missing_matrix) ... ok
+test_real_sender_knob_and_board_music_duty (__main__.DialPair.test_real_sender_knob_and_board_music_duty) ... ok
+test_shift_and_diagnostics (__main__.DialPair.test_shift_and_diagnostics) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 5.659s
+
+OK
+PASS: 16 pages, 89 menu labels from C++ controller
+PASS: rotary brightness, virtual pending/ACK, idle exit
+PASS: sensitivity, preset store/restore, scene
+PASS: capsule restore and recall via ACK
+PASS: legacy Activity start redirects to main timer; persistent countdown, stop, resume, persistent stopwatch and reset
+PASS: themes, quiet, save payload
+PASS: sculpture, semantic matrix, original 48-note melody and interruption
+PASS: mock ambient preference teach/preview/apply
+PASS: link loss and sensor failure gate
+PASS: all 88 non-Light menu routes reached using turn/dwell (including guarded/rejected actions)
+PASS: 20,000 deterministic random virtual events and pixel range
+PASS: direct actions, virtual ACK, environment deadband, preferences, presets/capsules, settings, failure guards, invalid input, stopwatch accumulation/limit, focus pause/resume/completion and link independence
+PASS: new rotary status paths; virtual matrix blank on failure; audio unavailable blocks playback and stops sculpture
+PASS: preview survives notice expiry, explicit second rotary approval changes actual virtual value only after ACK
+PASS: loss cancels preview, disabled ambient guard and notice pattern
+PASS: white boot, shared game board, directional motion, idle exit, result guard, timer mutual exclusion, sensor-loss termination, no brightness change
+PASS selected host/SIL tests (no physical device test)
